@@ -1,6 +1,3 @@
-Commands
-============
-
 
 Anything with {} are required arguments, () are optional.
 

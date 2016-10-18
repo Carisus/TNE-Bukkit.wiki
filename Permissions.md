@@ -1,6 +1,3 @@
-Permission Nodes
-================
-
 Anything with {} are required arguments, () are optional.
 
 | Node                | Description                                                                           | Command |

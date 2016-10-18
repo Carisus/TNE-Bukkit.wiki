@@ -1,6 +1,3 @@
-Features
-======================
-
 ##Current Features
 
   1. Administration
