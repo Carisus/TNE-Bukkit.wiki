@@ -1,9 +1,6 @@
-Config.yml
-===============
-
 The following is the default config
 
-```
+```YAML
 Core:
 
     #Whether or not to enable UUID support(results may vary if turned off).

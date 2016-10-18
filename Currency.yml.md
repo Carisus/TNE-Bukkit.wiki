@@ -1,9 +1,6 @@
-Currency.yml
-============
-
 Here is the default currency.yml
 
-```
+```YAML
 #All currency configurations that are available for the advanced currency system.
 #These only apply
 
