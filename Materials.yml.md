@@ -1,8 +1,6 @@
-Materials.yml
-================
-
 The default Materials file
-```
+
+```YAML
 Materials:
 
     #All configurations relating to items

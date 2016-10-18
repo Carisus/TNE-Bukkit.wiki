@@ -1,8 +1,6 @@
-Objects.yml
-=================
 
 The default Objects file
-```
+```YAML
 Objects:
 
     #All configurations relating to TNE commands

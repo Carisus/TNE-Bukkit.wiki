@@ -1,8 +1,5 @@
-Mobs.yml
-=================
-
 The default Mobs file
-```
+```YAML
 #All configurations relating to mobs.
 Mobs:
 

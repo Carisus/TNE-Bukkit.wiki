@@ -1,8 +1,5 @@
-Worlds.yml
-=============
-
 The default Worlds file
-```
+```YAML
 #All configurations that can be made world-specific
 #To use, please check the Example world below
 Worlds:

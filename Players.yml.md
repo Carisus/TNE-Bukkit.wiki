@@ -1,8 +1,5 @@
-Players.yml
-==============
-
 The default Players file
-```
+```YAML
 #Used for per-player configurations.
 Players:
 

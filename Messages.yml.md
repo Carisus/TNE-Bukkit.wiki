@@ -1,10 +1,7 @@
-Messages.yml
-==================
-
 The default Messages file
 
 You can change this for localization
-```
+```YAML
 #All configurable messages in TNE
 # Colour characters are supported, just use the colour code preceded by an ampersand character('&')
 # An alternate colouring format is also viable, just type out the name of the colour inside a less than and greater than symbol
