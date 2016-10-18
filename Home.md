@@ -1,1 +1,1 @@
-Welcome to the TNE-Bukkit wiki!
+Welcome to the TheNewEconomy wiki!
