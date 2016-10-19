@@ -17,6 +17,30 @@ Anything with {} are required arguments, () are optional.
 | /tne reload {all/config/mobs/worlds}                                          | tne.admin.reload    | Reload the TNE configurations or reload the specified file                            |
 | /tne save                                                                     | tne.admin.save      | Force saves all TNE data                                                              |
 
+##Auction
+
+| Command                                                                       | Permission          | Description                                                                           |
+|-------------------------------------------------------------------------------|---------------------|---------------------------------------------------------------------------------------|
+| /auction                                                                      |                     | Base auction command                                                                  |
+| /auction start {configurations}                                               | tne.auction.start   | Start a new auction,                                                                  |
+|                                                                               |                     | {item:{data value}} - The name of the item to auction off, defaults to held item,     |
+|                                                                               |                     | {amount:#} - The amount of {item} to auction off,                                     |
+|                                                                               |                     | {start:#} - The starting bid for this item,                                           |
+|                                                                               |                     | {increment:#} - The increment in which bids will be increased,                        |
+|                                                                               |                     | {time:#} - The length(in seconds) this auction will go on for,                        |
+|                                                                               |                     | {silent:true/false} - Whether or not this auction is a silent auction,                |
+|                                                                               |                     | {global:true/false} - Whether or not this auction is global or world-based,           |
+|                                                                               |                     | {permission:node} - The permission needed to partake in this auction.                 |
+| /auction bid {bid} (lot)                                                      | tne.auction.bid     | Place a bid on an auction.                                                            |
+| /auction claim {lot}                                                          | tne.auction.claim   | Claim an auction reward                                                               |
+| /auction cancel {lot}                                                         | tne.auction.cancel  | Cancel an auction. NOTE: Only administrators are allowed to cancel auctions with bids |
+| /auction info {lot}                                                           | tne.auction.info    | View auction information                                                              |
+| /auction list {global/world} {page}                                           | tne.auction.list    | View a list of auctions. {global/world} - The scope to list, leave blank to show your auctions |
+| /auction end {winner} {lot}                                                   | tne.auction.end     | Force an end to any auction. {winner(true/false)} = Pick winner?                      |
+
+bid = Amount to bid
+lot = The auction's lot number.
+
 
 ##Bank
 
@@ -117,17 +141,3 @@ Anything with {} are required arguments, () are optional.
 | /lottery enter {# tickets}                                                    |                     |                                                                                       |
 | /lottery edit                                                                 |                     |                                                                                       |
 | /lottery reset                                                                |                     |                                                                                       |
-
-
-##Auction
-
-| Command                                                                       | Permission          | Description                                                                           |
-|-------------------------------------------------------------------------------|---------------------|---------------------------------------------------------------------------------------|
-| /silentauction                                                                |                     | Base silent auction command                                                           |
-| /auction                                                                      |                     | Base auction command                                                                  |
-| /auction start                                                                |                     |                                                                                       |
-| /auction bid                                                                  |                     |                                                                                       |
-| /auction claim                                                                |                     |                                                                                       |
-| /auction cancel                                                               |                     |                                                                                       |
-| /auction info                                                                 |                     |                                                                                       |
-| /auction list                                                                 |                     |                                                                                       |

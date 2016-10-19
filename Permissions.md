@@ -15,6 +15,13 @@ Anything with {} are required arguments, () are optional.
 | tne.admin.purge     | Remove all accounts that have the default balance                                     | /tne purge
 | tne.admin.reload    | Reload the TNE configurations or reload the specified file                            | /tne reload {all/config/mobs/worlds}
 | tne.admin.save      | Force saves all TNE data                                                              | /tne save
+| tne.auction.start   | Start a new auction                                                                   | /tne start {configuration}
+| tne.auction.bid     | Place a bid on an auction                                                             | /auction bid {bid} {lot}
+| tne.auction.claim   | Claim an auction reward                                                               | /auction claim {lot}
+| tne.auction.cancel  | Cancel an auction                                                                     | /auction cancel {lot}
+| tne.auction.info    | View auction information                                                              | /auction info {lot}
+| tne.auction.list    | View a list of auctions                                                               | /auction list {global/world} {page}
+| tne.auction.end     | Force an end to any auctions                                                          | /auction end {winner} {lot}
 | tne.bank.*          | Gives access to all Bank commands | |
 | tne.bank            | | |
 | tne.bank.help       | General bank help                                                                     | /bank help
